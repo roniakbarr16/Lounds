@@ -1,0 +1,1375 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.5;
+    max-width: 480px;
+    margin: 0 auto;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    min-height: 100vh;
+    position: relative;
+}
+
+.container {
+    padding-bottom: 70px;
+    display: none;
+}
+
+.container.active {
+    display: block;
+}
+
+/* ============================================
+   LANDING PAGE STYLES
+   ============================================ */
+
+.landing-page {
+    min-height: 100vh;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.landing-content {
+    text-align: center;
+    color: #333;
+    max-width: 400px;
+    width: 100%;
+}
+
+.app-logo {
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.app-logo i {
+    font-size: 80px;
+    margin-bottom: 20px;
+    color: #4a6fa5;
+}
+
+.app-logo h1 {
+    font-size: 48px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #2c5282;
+}
+
+.welcome-message {
+    margin-bottom: 40px;
+}
+
+.welcome-message h2 {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+.welcome-message p {
+    font-size: 18px;
+    color: #666;
+}
+
+.landing-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 50px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 16px 24px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #4a6fa5, #2c5282);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #3a5f95, #1c4272);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(44, 82, 130, 0.3);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #4a6fa5;
+    border: 2px solid #4a6fa5;
+}
+
+.btn-secondary:hover {
+    background-color: rgba(74, 111, 165, 0.1);
+    transform: translateY(-2px);
+}
+
+.app-features {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 1px solid rgba(0,0,0,0.1);
+}
+
+.feature {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.feature i {
+    font-size: 24px;
+    margin-bottom: 5px;
+    color: #4a6fa5;
+}
+
+.feature span {
+    font-size: 14px;
+    color: #555;
+}
+
+/* ============================================
+   AUTH PAGES STYLES
+   ============================================ */
+
+.auth-page {
+    min-height: 100vh;
+    background-color: #f8f9fa;
+}
+
+.auth-header {
+    background: linear-gradient(135deg, #4a6fa5, #2c5282);
+    color: white;
+    padding: 20px 16px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.auth-header h1 {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 0 auto;
+}
+
+.auth-content {
+    padding: 30px 20px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.auth-logo {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.auth-logo i {
+    font-size: 60px;
+    color: #4a6fa5;
+    margin-bottom: 15px;
+}
+
+.auth-logo h2 {
+    font-size: 36px;
+    color: #2c5282;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.auth-subtitle {
+    color: #666;
+    font-size: 16px;
+}
+
+.auth-form {
+    background-color: white;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #2c3e50;
+    font-size: 15px;
+}
+
+.input-with-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-with-icon i {
+    position: absolute;
+    left: 15px;
+    color: #4a6fa5;
+    font-size: 18px;
+}
+
+.input-with-icon input {
+    width: 100%;
+    padding: 15px 15px 15px 50px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.input-with-icon input:focus {
+    outline: none;
+    border-color: #4a6fa5;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 15px;
+    background: none;
+    border: none;
+    color: #666;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.toggle-password:hover {
+    color: #4a6fa5;
+}
+
+.validation-message {
+    margin-top: 5px;
+    font-size: 14px;
+    min-height: 20px;
+}
+
+.validation-message.error {
+    color: #dc3545;
+}
+
+.validation-message.success {
+    color: #28a745;
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding-left: 35px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #555;
+}
+
+.checkbox-container input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.checkmark {
+    position: absolute;
+    left: 0;
+    height: 22px;
+    width: 22px;
+    background-color: #eee;
+    border-radius: 5px;
+}
+
+.checkbox-container:hover input ~ .checkmark {
+    background-color: #ccc;
+}
+
+.checkbox-container input:checked ~ .checkmark {
+    background-color: #4a6fa5;
+}
+
+.checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+
+.checkbox-container input:checked ~ .checkmark:after {
+    display: block;
+}
+
+.checkbox-container .checkmark:after {
+    left: 8px;
+    top: 4px;
+    width: 5px;
+    height: 10px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.checkbox-container a {
+    color: #4a6fa5;
+    text-decoration: none;
+}
+
+.checkbox-container a:hover {
+    text-decoration: underline;
+}
+
+.btn-block {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.forgot-password {
+    text-align: right;
+    margin-top: 8px;
+}
+
+.forgot-password a {
+    color: #4a6fa5;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.forgot-password a:hover {
+    text-decoration: underline;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    margin: 25px 0;
+    color: #666;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid #ddd;
+}
+
+.divider span {
+    padding: 0 15px;
+    font-size: 14px;
+}
+
+.social-login {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.btn-social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+    border-radius: 10px;
+    font-weight: 600;
+    border: 1px solid #ddd;
+    background-color: white;
+    color: #333;
+    transition: all 0.3s;
+}
+
+.btn-social:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.btn-facebook {
+    border-color: #3b5998;
+    color: #3b5998;
+}
+
+.btn-facebook:hover {
+    background-color: #f8f9ff;
+}
+
+.btn-google {
+    border-color: #db4437;
+    color: #db4437;
+}
+
+.btn-google:hover {
+    background-color: #fff5f5;
+}
+
+.auth-footer {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.auth-footer p {
+    color: #666;
+    font-size: 15px;
+}
+
+.auth-footer a {
+    color: #4a6fa5;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-footer a:hover {
+    text-decoration: underline;
+}
+
+/* ============================================
+   MAIN APP STYLES
+   ============================================ */
+
+/* Header */
+.page-header {
+    background: linear-gradient(135deg, #4a6fa5, #2c5282);
+    color: white;
+    padding: 20px 16px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    box-shadow: 0 4px 12px rgba(44, 82, 130, 0.2);
+}
+
+.page-header h1 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.page-header p {
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+.greeting {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.greeting h1 {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.greeting i {
+    font-size: 22px;
+    color: rgba(255,255,255,0.9);
+}
+
+.search-bar {
+    display: flex;
+    background-color: white;
+    border-radius: 12px;
+    padding: 10px 16px;
+    align-items: center;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.search-bar i {
+    color: #4a6fa5;
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.search-bar input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 16px;
+    color: #555;
+}
+
+.search-bar input::placeholder {
+    color: #999;
+}
+
+/* Main Content */
+main {
+    padding: 20px 16px;
+}
+
+.section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    margin-top: 24px;
+}
+
+.section-title h2 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.section-title a {
+    color: #4a6fa5;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+/* Layanan */
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 10px;
+}
+
+.service-item {
+    background-color: white;
+    border-radius: 12px;
+    padding: 16px 10px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.service-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.service-icon {
+    width: 50px;
+    height: 50px;
+    background-color: #e8f0fe;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 10px;
+    color: #4a6fa5;
+    font-size: 22px;
+}
+
+.service-item p {
+    font-weight: 500;
+    color: #2c3e50;
+    font-size: 14px;
+}
+
+/* Rekomendasi */
+.recommendations {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 10px;
+}
+
+.recommendation-item {
+    background-color: white;
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    display: flex;
+    align-items: center;
+    transition: transform 0.2s;
+    cursor: pointer;
+}
+
+.recommendation-item:hover {
+    transform: translateY(-3px);
+}
+
+.rec-logo {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #4a6fa5, #2c5282);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 24px;
+    margin-right: 16px;
+    flex-shrink: 0;
+    overflow: hidden;
+    position: relative;
+}
+
+.rec-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.logo-placeholder {
+    display: none;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #4a6fa5, #2c5282);
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.rec-details {
+    flex: 1;
+}
+
+.rec-details h3 {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: #2c3e50;
+}
+
+.rec-details .distance {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 4px;
+    display: flex;
+    align-items: center;
+}
+
+.rec-details .distance i {
+    margin-right: 5px;
+    font-size: 12px;
+}
+
+.rec-details .rating-price {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 8px;
+}
+
+.rating {
+    background-color: #ffc107;
+    color: #333;
+    padding: 2px 8px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+}
+
+.rating i {
+    margin-right: 3px;
+    font-size: 11px;
+}
+
+.price {
+    font-weight: 600;
+    color: #2c5282;
+    font-size: 15px;
+}
+
+/* Status Pesanan */
+.order-status {
+    background-color: white;
+    border-radius: 16px;
+    padding: 20px;
+    margin-top: 24px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.order-status h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: #2c3e50;
+}
+
+.order-details {
+    background-color: #f8f9fa;
+    border-radius: 12px;
+    padding: 16px;
+    border-left: 4px solid #4a6fa5;
+}
+
+.order-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.order-id {
+    font-weight: 600;
+    color: #2c5282;
+    font-size: 16px;
+}
+
+.order-status-badge {
+    background-color: #e8f0fe;
+    color: #2c5282;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.order-eta {
+    color: #666;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+}
+
+.order-eta i {
+    margin-right: 8px;
+    color: #4a6fa5;
+}
+
+/* Halaman Pesanan */
+.orders-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.order-card {
+    background-color: white;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.order-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.order-card-id {
+    font-weight: 600;
+    color: #2c5282;
+    font-size: 16px;
+}
+
+.order-card-status {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.status-processing {
+    background-color: #e8f0fe;
+    color: #2c5282;
+}
+
+.status-completed {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status-pending {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.order-card-details {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.order-item {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #eee;
+}
+
+.order-item:last-child {
+    border-bottom: none;
+}
+
+.order-item-name {
+    color: #555;
+}
+
+.order-item-value {
+    font-weight: 500;
+    color: #2c3e50;
+}
+
+.order-total {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 2px solid #eee;
+    font-weight: 600;
+    color: #2c5282;
+    font-size: 16px;
+}
+
+/* Halaman Chat */
+.chat-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.chat-item {
+    background-color: white;
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    display: flex;
+    align-items: center;
+    transition: transform 0.2s;
+    cursor: pointer;
+}
+
+.chat-item:hover {
+    transform: translateY(-3px);
+}
+
+.chat-avatar {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #4a6fa5, #2c5282);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 24px;
+    margin-right: 16px;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.chat-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.avatar-placeholder {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #4a6fa5, #2c5282);
+    color: white;
+}
+
+.chat-details {
+    flex: 1;
+}
+
+.chat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.chat-name {
+    font-size: 17px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.chat-time {
+    font-size: 13px;
+    color: #888;
+}
+
+.chat-preview {
+    font-size: 15px;
+    color: #666;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chat-message {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 200px;
+}
+
+.chat-unread {
+    background-color: #4a6fa5;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Halaman Profile */
+.profile-content {
+    padding: 20px 16px;
+}
+
+.profile-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.profile-avatar {
+    width: 120px;
+    height: 120px;
+    background: linear-gradient(135deg, #4a6fa5, #2c5282);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 48px;
+    margin-bottom: 20px;
+    border: 5px solid white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.profile-name {
+    font-size: 28px;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.profile-email {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.profile-section {
+    background-color: white;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.profile-section h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.profile-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.profile-item:last-child {
+    border-bottom: none;
+}
+
+.profile-item-left {
+    display: flex;
+    align-items: center;
+}
+
+.profile-item-icon {
+    width: 40px;
+    height: 40px;
+    background-color: #e8f0fe;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #4a6fa5;
+    font-size: 18px;
+    margin-right: 15px;
+}
+
+.profile-item-text h4 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 3px;
+}
+
+.profile-item-text p {
+    font-size: 14px;
+    color: #888;
+}
+
+.profile-item-right {
+    color: #999;
+    font-size: 18px;
+}
+
+.profile-language {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+}
+
+.language-name {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+/* Divider */
+.divider {
+    height: 1px;
+    background-color: #eee;
+    margin: 10px 0;
+}
+
+/* Bottom Navigation */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    max-width: 480px;
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 12px 0;
+    border-top: 1px solid #eaeaea;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.05);
+    z-index: 100;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: #777;
+    font-size: 12px;
+    transition: color 0.2s;
+    width: 60px;
+}
+
+.nav-item.active {
+    color: #4a6fa5;
+}
+
+.nav-item i {
+    font-size: 22px;
+    margin-bottom: 4px;
+}
+
+.nav-item:hover {
+    color: #4a6fa5;
+}
+
+/* Halaman Layanan */
+.service-page {
+    display: block;
+    padding-bottom: 70px;
+}
+
+.service-header {
+    background: linear-gradient(135deg, #4a6fa5, #2c5282);
+    color: white;
+    padding: 20px 16px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.back-button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    margin-right: 15px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    transition: background-color 0.2s;
+    text-decoration: none;
+}
+
+.back-button:hover {
+    background-color: rgba(255,255,255,0.1);
+}
+
+.service-header h2 {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.service-content {
+    padding: 20px 16px;
+}
+
+.service-image {
+    width: 100%;
+    height: 200px;
+    background-color: #f0f0f0;
+    border-radius: 16px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #999;
+    font-size: 14px;
+    position: relative;
+}
+
+.service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.image-placeholder {
+    display: none;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    background-color: #e9ecef;
+    color: #6c757d;
+    font-weight: 500;
+}
+
+.service-description {
+    background-color: white;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.service-description h3 {
+    font-size: 20px;
+    color: #2c3e50;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.service-description p {
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.price-info {
+    background-color: #f8f9fa;
+    border-radius: 12px;
+    padding: 16px;
+    margin-top: 20px;
+}
+
+.price-info h4 {
+    color: #2c5282;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.price-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.price-item:last-child {
+    border-bottom: none;
+}
+
+.book-button {
+    display: block;
+    width: 100%;
+    background: linear-gradient(135deg, #4a6fa5, #2c5282);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 16px;
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 25px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.book-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(44, 82, 130, 0.3);
+}
+/* ============================================
+   LOGO IMAGE STYLES
+   ============================================ */
+
+/* Logo di Landing Page */
+.app-logo {
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.logo-img {
+    width: 220px;
+    height: 220px;
+    object-fit: contain;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    /* Border dihapus */
+    border: none;
+}
+
+.logo-fallback {
+    display: none;
+    width: 120px;
+    height: 120px;
+    background: linear-gradient(135deg, #4a6fa5, #2c5282);
+    border-radius: 20px;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    color: white;
+    font-size: 60px;
+    border: none; /* Juga dihapus di fallback */
+}
+
+.app-logo h1 {
+    font-size: 48px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #2c5282;
+}
+
+/* Logo di Auth Pages */
+.auth-logo {
+    text-align: center;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.auth-logo .logo-img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 15px;
+    border-radius: 15px;
+    border: none; /* Juga dihapus di auth pages */
+}
+
+.auth-logo .logo-fallback {
+    display: none;
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(135deg, #4a6fa5, #2c5282);
+    border-radius: 15px;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    color: white;
+    font-size: 50px;
+    border: none; /* Juga dihapus di fallback auth pages */
+}
+
+.auth-logo h2 {
+    font-size: 36px;
+    color: #2c5282;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+/* ============================================
+   RESPONSIVE ADJUSTMENTS
+   ============================================ */
+
+@media (max-width: 400px) {
+    .services {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .rec-logo, .chat-avatar {
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+    }
+    
+    .rec-details h3, .chat-name {
+        font-size: 16px;
+    }
+    
+    .profile-avatar {
+        width: 100px;
+        height: 100px;
+        font-size: 40px;
+    }
+    
+    .app-logo i {
+        font-size: 60px;
+    }
+    
+    .app-logo h1 {
+        font-size: 36px;
+    }
+    
+    .welcome-message h2 {
+        font-size: 24px;
+    }
+    
+    .welcome-message p {
+        font-size: 16px;
+    }
+    
+    .auth-content {
+        padding: 20px 15px;
+    }
+    
+    .auth-form {
+        padding: 20px;
+    }
+    
+    .input-with-icon input {
+        padding: 12px 12px 12px 45px;
+    }
+}

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>LOUNDS - Chat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container active" id="chat-page">
+      <header class="page-header">
+        <h1>Pesan</h1>
+        <p>Chat dengan laundry dan customer service</p>
+      </header>
+
+      <main>
+        <div class="chat-list">
+          <div class="chat-item">
+            <div class="chat-avatar">
+              <img
+                src="images/rb-laundry-logo.jpg"
+                alt="RB Laundry Semarang"
+                onerror="this.style.display='none';"
+              />
+              <div class="avatar-placeholder">
+                <i class="fas fa-tshirt"></i>
+              </div>
+            </div>
+            <div class="chat-details">
+              <div class="chat-header">
+                <div class="chat-name">RB Laundry Semarang</div>
+                <div class="chat-time">10:30</div>
+              </div>
+              <div class="chat-preview">
+                <div class="chat-message">Pesanan #KD-991 sedang diproses</div>
+                <div class="chat-unread">2</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="chat-item">
+            <div class="chat-avatar">
+              <img
+                src="images/tiger-laundry-logo.jpg"
+                alt="Tiger Laundry Express"
+                onerror="this.style.display='none';"
+              />
+              <div class="avatar-placeholder">
+                <i class="fas fa-bolt"></i>
+              </div>
+            </div>
+            <div class="chat-details">
+              <div class="chat-header">
+                <div class="chat-name">Tiger Laundry Express</div>
+                <div class="chat-time">Kemarin</div>
+              </div>
+              <div class="chat-preview">
+                <div class="chat-message">Pesanan Anda sudah siap diambil</div>
+                <div class="chat-unread">1</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="chat-item">
+            <div class="chat-avatar">
+              <div class="avatar-placeholder">
+                <i class="fas fa-headset"></i>
+              </div>
+            </div>
+            <div class="chat-details">
+              <div class="chat-header">
+                <div class="chat-name">Customer Service</div>
+                <div class="chat-time">2 hari lalu</div>
+              </div>
+              <div class="chat-preview">
+                <div class="chat-message">Terima kasih atas feedback Anda</div>
+                <div class="chat-unread">0</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="chat-item">
+            <div class="chat-avatar">
+              <div class="avatar-placeholder">
+                <i class="fas fa-store"></i>
+              </div>
+            </div>
+            <div class="chat-details">
+              <div class="chat-header">
+                <div class="chat-name">Clean & Fresh Laundry</div>
+                <div class="chat-time">3 hari lalu</div>
+              </div>
+              <div class="chat-preview">
+                <div class="chat-message">Ada promo khusus bulan ini</div>
+                <div class="chat-unread">0</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="chat-item">
+            <div class="chat-avatar">
+              <div class="avatar-placeholder">
+                <i class="fas fa-concierge-bell"></i>
+              </div>
+            </div>
+            <div class="chat-details">
+              <div class="chat-header">
+                <div class="chat-name">Laundry Cepat</div>
+                <div class="chat-time">Minggu lalu</div>
+              </div>
+              <div class="chat-preview">
+                <div class="chat-message">
+                  Pesanan sudah sampai, terima kasih
+                </div>
+                <div class="chat-unread">0</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <nav class="bottom-nav">
+      <a href="home.html" class="nav-item">
+        <i class="fas fa-home"></i>
+        <span>Home</span>
+      </a>
+      <a href="pesanan.html" class="nav-item">
+        <i class="fas fa-shopping-bag"></i>
+        <span>Pesanan</span>
+      </a>
+      <a href="chat.html" class="nav-item active">
+        <i class="fas fa-comment-dots"></i>
+        <span>Chat</span>
+      </a>
+      <a href="profile.html" class="nav-item">
+        <i class="fas fa-user"></i>
+        <span>Profile</span>
+      </a>
+    </nav>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
